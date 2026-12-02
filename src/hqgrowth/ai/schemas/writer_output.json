@@ -1,0 +1,5 @@
+{"type":"object","additionalProperties":false,"required":["items"],
+ "properties":{"items":{"type":"array","items":{"type":"object","additionalProperties":false,
+   "required":["id","sms","email_subject","email_body"],
+   "properties":{"id":{"type":"string"},"sms":{"type":["string","null"]},
+                 "email_subject":{"type":["string","null"]},"email_body":{"type":["string","null"]}}}}}}

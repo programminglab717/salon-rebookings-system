@@ -1,0 +1,19 @@
+# Paste under `services:` in /opt/hqla-stack/docker-compose.yml (10-deployment.md). This repo = /opt/hqla-stack/growth.
+  hq_growth:
+    image: hq-growth:latest
+    build: ./growth            # /opt/hqla-stack/growth = this repo
+    container_name: hq_growth
+    restart: unless-stopped
+    env_file: ./growth/.env    # chmod 600, root-owned; never committed
+    environment:
+      TZ: America/Los_Angeles
+      CODEX_HOME: /data/codex
+      GEMINI_CLI_HOME: /data/gemini
+    volumes:
+      - ./growth/data:/data    # chown 10001:10001 (the image's non-root user 'app')
+    read_only: true            # /app is read-only at runtime; the CLIs write only under /data (and /tmp)
+    tmpfs: [/tmp]
+    networks: [backend]
+    mem_limit: 1g
+    cpus: 1.0
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "5" } }

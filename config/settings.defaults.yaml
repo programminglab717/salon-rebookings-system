@@ -1,0 +1,81 @@
+# settings.defaults.yaml · business defaults. growth.settings rows override these at the start of every job.
+# Secrets and infrastructure come from env (10-deployment.md), never from here.
+
+SEND_MODE: shadow                 # live only if env SEND_MODE=live AND this resolves to live
+EMAIL_ENABLED: "yes"
+VARIANT_A_ENABLED: "yes"
+VARIANT_B_ENABLED: "yes"
+FEATURED_ENABLED: "yes"
+ALLOW_UNCONFIRMED_STAGES: "no"    # live mode only; shadow always uses every stage
+
+# segments (days since last completed visit)
+RECENT_MAX_DAYS: 90
+WINBACK_MAX_DAYS: 365
+WINBACK_FALLBACK_SERVICE: 73797595  # Wig Install
+
+# cadence (owner decision D4)
+TOUCH2_DELAY_DAYS: 6
+REST_DAYS: 30
+FEATURED_MIN_GAP_DAYS: 21
+MAX_CYCLES_PER_180D: 3
+DORMANT_DAYS: 180
+ATTRIBUTION_DAYS: 21
+MAX_POSTPONE_DAYS: 10
+
+# throttles
+MAX_NEW_CYCLES_PER_DAY: 40
+MAX_SMS_PER_DAY: 60
+MAX_SENDS_PER_TICK: 8
+SEND_DAYS: "Tue,Wed,Thu,Fri,Sat"
+SEND_START: "10:30"
+SEND_END: "18:00"
+
+# contact policy (05)
+SMS_MAX_PER_7_DAYS: 2
+OTHER_FLOW_GAP_DAYS: 3
+RECENT_IG_DAYS: 3
+OPEN_ISSUE_DAYS: 30
+MAINT_QUIET_DAYS: 30
+NO_SHOW_QUIET_DAYS: 90
+RECENT_CANCEL_DAYS: 7
+CONSENT_MAX_AGE_DAYS: 14
+ALLOW_INTL_SMS: "no"
+EXCLUDE_CONTACTS: ""              # comma list of phones (E.164) / emails never to contact
+EXCLUDE_EMAIL_DOMAINS: "hairqueenla.com,hairqueenla.online"
+
+# channels
+REACHINBOX_CAMPAIGN_ID: SET_ME    # "HQ Salon Rebooking" (owner creates it); email off while SET_ME
+GHL_TAG: salon-rebooking
+
+# win-back offer (owner sets on the dashboard)
+WINBACK_OFFER_ENABLED: "no"
+WINBACK_OFFER_TEXT: ""
+WINBACK_OFFER_CODE: ""
+WINBACK_OFFER_TERMS: ""
+
+# AI
+AI_PROVIDERS: "codex,gemini"
+AI_BATCH_SIZE: 10
+AI_MAX_ATTEMPTS: 2
+AI_COOLDOWN_MIN: 60
+AI_TIMEOUT_S: 240
+AI_REVIEW_TOUCH2: "yes"
+AI_LOG_TEXT: "yes"
+CODEX_MODEL: ""                   # empty = the CLI's default model
+CODEX_REASONING: medium
+GEMINI_MODEL: ""
+AI_LIMIT_PATTERNS: "usage limit|rate limit|quota|too many requests|429|exceeded"
+AI_AUTH_PATTERNS: "log in|login|not logged in|not authenticated|authentication|auth method|unauthorized|401|expired"
+TEMPLATE_FALLBACK: "no"
+
+# writing
+STYLIST_NAMES: "Nicole,Tristan,Tristian,Mia,Jade,Erica,Bree,Kai,Michael"
+
+# ---- added by the builder (docs/BUILD_NOTES.md) ----
+TOUCH2_MAX_POSTPONE_DAYS: 4       # 05: touch 2 postponed more than 4 days -> skipped
+REPICK_AFTER_DISCARD_DAYS: 7      # 05: a discarded touch-1 cycle may be picked again after 7 days
+WINBACK_REPEAT_DAYS: 180          # 05 planner priority 2: a new win-back only if the last one was > 180 days ago
+SYNC_FRESH_MINUTES: 60            # 04: synced visits count as a live booking check only if this fresh
+ACUITY_PHONE_FILTER: "no"         # 04 *verify*: use GET /appointments?phone= in the just-in-time check
+AI_SPLIT_ON_BAD_BATCH: "yes"      # 02: a malformed batch is retried once whole, then split into single items
+TRACE_ENABLED: "no"               # ops.trace columns are not in the pack; off until the ops agent confirms them

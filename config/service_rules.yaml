@@ -1,0 +1,198 @@
+# service_rules.yaml · salon rebooking rules (v1, 2026-12-02, proposed by the ops agent from the booking data)
+# Every stage is `confirmed: false` until the owner confirms the timing (11-open-items.md).
+#   - SEND_MODE=shadow: unconfirmed stages ARE used (so the owner can see the drafts).
+#   - SEND_MODE=live: unconfirmed stages are NOT used, unless setting ALLOW_UNCONFIRMED_STAGES=yes.
+# Acuity appointment type ids are from fixtures/acuity_appointment_types.json.
+
+version: 1
+
+# Clean names for messages. Acuity names have typos and trailing spaces; any id not listed uses its name trimmed.
+display_names:
+  74056365: "Wig Maintenance"                 # Acuity: "Wig install Maintenace"
+  86804095: "Wig Take Down"
+  74054407: "Microlinks / Beaded Weft"
+  87792518: "Clip-In / Tape-In Maintenance"
+  87792330: "K-Tip / I-Tip Maintenance"
+  87792196: "Sew-In Maintenance"
+  100650727: "Miracle Knots (hair included)"
+  74055129: "Wig Install & Makeup Combo"
+  74054855: "Birthday Special: Wig Install & Makeup"
+  74056580: "Half-Up Half-Down Sew-In"
+  74056479: "Closure Sew-In"
+  74054286: "Frontal Sew-In"
+  74054262: "Traditional Sew-In"
+
+# Names of appointment types that no longer exist in Acuity but appear in old appointments.
+retired_type_patterns:
+  - { pattern: "^Extension Maintenance", family: microlinks }
+  - { pattern: "^Ponytail", family: ponytail }
+
+# label = how a message may refer to what they had ("your sew-in"). main_service = default service for win-back.
+# stage.service: an appointment type id, or
+#   "same"                     = the exact type of their last visit
+#   "last_in_family:<family>"  = the last type they had in that family (else the fallback id after "|")
+# stage.why: the ONLY reason the AI may give for the timing. Keep these factual and modest. Owner must confirm them.
+families:
+  wig:
+    label: "wig install"
+    type_ids: [73797595, 73798785, 74055129, 74054855, 74056365]
+    owned_by: maintenance        # variant A never sends rebook for this family; the wig maintenance flow does
+    main_service: 73797595
+    stages: []
+
+  sew_in:
+    label: "sew-in"
+    type_ids: [74054262, 74056479, 74054286, 74056580]
+    main_service: same
+    stages:
+      - { key: maintenance, from_day: 21, to_day: 41, service: 87792196, confirmed: false,
+          why: "a maintenance visit a few weeks in keeps a sew-in neat and fresh" }
+      - { key: new_install, from_day: 42, to_day: 90, service: same, confirmed: false,
+          why: "most sew-ins are redone after about 6 to 8 weeks" }
+
+  sew_in_maintenance:
+    label: "sew-in maintenance"
+    type_ids: [87792196]
+    main_service: "last_in_family:sew_in|74054262"
+    stages:
+      - { key: new_install, from_day: 21, to_day: 90, service: "last_in_family:sew_in|74054262", confirmed: false,
+          why: "after a maintenance visit, the next step is usually a fresh install" }
+
+  quick_weave:
+    label: "quick weave"
+    type_ids: [79843393]
+    main_service: 79843393
+    stages:
+      - { key: redo, from_day: 28, to_day: 90, service: same, confirmed: false,
+          why: "a quick weave is usually redone after about 4 weeks" }
+
+  tape_ins:
+    label: "tape-ins"
+    type_ids: [74054323, 87792518]
+    main_service: 74054323
+    stages:
+      - { key: move_up, from_day: 42, to_day: 90, service: 87792518, confirmed: false,
+          why: "tape-ins are usually moved up every 6 to 8 weeks" }
+
+  tips:
+    label: "K-tips / I-tips"
+    type_ids: [74054477, 74054515, 87792330]
+    main_service: "last_in_family:tips|74054515"
+    stages:
+      - { key: maintenance, from_day: 56, to_day: 90, service: 87792330, confirmed: false,
+          why: "K-tips and I-tips usually need maintenance after about 8 to 12 weeks" }
+
+  microlinks:
+    label: "extensions"
+    type_ids: [74054407, 99943078, 74054655, 84861200]
+    main_service: same
+    stages:
+      - { key: refresh, from_day: 42, to_day: 90, service: same, confirmed: false,
+          why: "extensions usually need a refresh after about 6 to 8 weeks" }   # OWNER: which maintenance service fits microlinks / hybrid / Brazilian knots?
+
+  clip_ins:
+    label: "clip-ins"
+    type_ids: [87790866]
+    main_service: 87790866
+    stages: []
+
+  ponytail:
+    label: "ponytail"
+    type_ids: [74055331, 74055852, 74055984]
+    main_service: same
+    stages:
+      - { key: redo, from_day: 21, to_day: 90, service: same, confirmed: false,
+          why: "many clients rebook their ponytail every few weeks" }
+
+  silk_press:
+    label: "silk press"
+    type_ids: [74054569]
+    main_service: 74054569
+    stages:
+      - { key: redo, from_day: 21, to_day: 90, service: 74054569, confirmed: false,
+          why: "a silk press is usually refreshed every 2 to 4 weeks" }
+
+  wash_style:
+    label: "wash and style"
+    type_ids: [74055257]
+    main_service: 74055257
+    stages:
+      - { key: redo, from_day: 14, to_day: 90, service: 74055257, confirmed: false,
+          why: "a regular wash and style keeps natural hair healthy and styled" }
+
+  braid_down:
+    label: "wash and braid down"
+    type_ids: [74055163]
+    main_service: 74055163
+    stages:
+      - { key: redo, from_day: 21, to_day: 90, service: 74055163, confirmed: false,
+          why: "a fresh braid down every few weeks keeps your natural hair protected" }
+
+  haircut:
+    label: "haircut"
+    type_ids: [74524145]
+    main_service: 74524145
+    stages:
+      - { key: trim, from_day: 56, to_day: 90, service: 74524145, confirmed: false,
+          why: "a trim every 8 to 12 weeks keeps ends healthy" }
+
+  miracle_knots:
+    label: "Miracle Knots"
+    type_ids: [100650727]
+    main_service: 100650727
+    stages:
+      - { key: redo, from_day: 42, to_day: 90, service: 100650727, confirmed: false,
+          why: "knotless styles are usually redone after about 6 weeks" }
+
+  makeup:
+    label: "makeup"
+    type_ids: [74054914, 74055088]
+    main_service: 74054914
+    stages: []                   # event-driven: featured / win-back only
+
+  color:
+    label: "color"
+    type_ids: [86422017, 74871974, 74871614, 74871705, 83361524, 83361499, 74871653, 74871763, 74871824, 74870885, 75796556, 74871869]
+    main_service: null           # color services are PRIVATE in Acuity: never recommended
+    stages: []
+
+  take_down:
+    label: "take-down"
+    type_ids: [86804390, 86804318, 86804345, 86803913, 86804245, 86804095]
+    main_service: null
+    next_install:                # take-down type -> the install that usually follows
+      86803913: 74054262         # Sew In Take Down -> Traditional Sew-In
+      86804245: 74054323         # Tape In Take Down -> Tape-Ins
+      86804318: 74054477         # I-Tip Take Down -> I-Tips
+      86804345: 74054515         # K-Tip Take Down -> K-Tips
+      86804390: 87790866         # Clip In Take Down -> Clip-Ins
+      86804095: 73797595         # Wig Take Down -> Wig Install
+    stages:
+      - { key: next_install, from_day: 7, to_day: 90, service: next_install, confirmed: false,
+          why: "after a take-down, the next step is a fresh install" }
+
+  special:
+    label: "appointment"
+    type_ids: [74057069]          # Bestie Deal
+    main_service: null
+    stages: []
+
+# Featured-service relevance: the week's featured service (its family = key) goes only to clients whose
+# families in the last 12 months intersect this list. "*" = everyone.
+featured_audience:
+  wig:                [wig, sew_in, sew_in_maintenance, quick_weave, take_down, special, braid_down, makeup]
+  sew_in:             [sew_in, sew_in_maintenance, quick_weave, wig, take_down, braid_down]
+  sew_in_maintenance: [sew_in, sew_in_maintenance]
+  quick_weave:        [quick_weave, sew_in, sew_in_maintenance, wig]
+  tape_ins:           [tape_ins, tips, microlinks, clip_ins]
+  tips:               [tape_ins, tips, microlinks]
+  microlinks:         [tape_ins, tips, microlinks, clip_ins]
+  clip_ins:           [clip_ins, tape_ins, tips, microlinks, silk_press, wash_style]
+  ponytail:           [ponytail, silk_press, wash_style, braid_down, makeup, wig]
+  silk_press:         [silk_press, wash_style, haircut, braid_down, miracle_knots, ponytail, color]
+  wash_style:         [silk_press, wash_style, haircut, braid_down, miracle_knots, color]
+  braid_down:         [braid_down, wig, sew_in, silk_press, wash_style]
+  haircut:            [silk_press, wash_style, haircut, braid_down, color]
+  miracle_knots:      [miracle_knots, braid_down, silk_press, wash_style, haircut]
+  makeup:             ["*"]
+  special:            ["*"]

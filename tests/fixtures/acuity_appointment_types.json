@@ -1,0 +1,1061 @@
+[
+ {
+  "id": 73798785,
+  "name": "Glueless Wig Install",
+  "active": true,
+  "private": false,
+  "price": "300.00",
+  "duration": 150,
+  "category": " Wig Services",
+  "description": "Includes a wash and blow dry, and this service includes a braid down foundation for a secure glueless installation. The wig is applied without adhesive for a natural look that can easily be removed.\nBenefits\n• No glue or edge damage\n• Flexible daily wear\n• Comfortable and protective style",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=73798785",
+  "type": "service",
+  "addonIDs": [
+   6479599,
+   6203962,
+   7142644,
+   6203985,
+   6482065,
+   6479571
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74055129,
+  "name": "Wig Install & MakeUp Combo",
+  "active": true,
+  "private": false,
+  "price": "475.00",
+  "duration": 270,
+  "category": " Wig Services",
+  "description": "Enjoy A Special Rate By Booking Your install And Makeup Together",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74055129",
+  "type": "service",
+  "addonIDs": [
+   6479599,
+   6203962,
+   7142644,
+   6203985,
+   6482065,
+   6479571
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74056365,
+  "name": "Wig install Maintenace",
+  "active": true,
+  "private": false,
+  "price": "275.00",
+  "duration": 180,
+  "category": " Wig Services",
+  "description": "Refresh and maintain your previously installed wig with a professional cleanse, reinstall, and restyle. This service keeps your previous install looking fresh.\nBenefits\n• Extends the install of your wig\n• Restores style and appearance without complete takedown",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74056365",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 73797595,
+  "name": "Wig Install",
+  "active": true,
+  "private": false,
+  "price": "300.00",
+  "duration": 180,
+  "category": " Wig Services",
+  "description": "All services include a wash and blow dry, and wig installs include a braid down foundation for a secure and seamless application. Your wig is customized, installed, and styled for a natural flawless finish.\nBenefits\n• Long-lasting and secure install\n• Natural appearance\n• Protects natural hair underneath",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=73797595",
+  "type": "service",
+  "addonIDs": [
+   6479599,
+   6203962,
+   7142644,
+   6203985,
+   6482065,
+   6479571
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74870885,
+  "name": "Short Length All Over Color",
+  "active": true,
+  "private": true,
+  "price": "375.00",
+  "duration": 210,
+  "category": "Color Services",
+  "description": "This is a one step color application. Wash and styling is included.",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74870885",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 83361499,
+  "name": "Medium Length All Over Color ",
+  "active": true,
+  "private": true,
+  "price": "475.00",
+  "duration": 240,
+  "category": "Color Services",
+  "description": "This is a one step color application for medium length hair.  Wash and styling is included.",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=83361499",
+  "type": "service",
+  "addonIDs": [
+   7142644
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 83361524,
+  "name": "Long Length All Over Color ",
+  "active": true,
+  "private": true,
+  "price": "575.00",
+  "duration": 270,
+  "category": "Color Services",
+  "description": "This is a one step color application. Wash and styling is included.",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=83361524",
+  "type": "service",
+  "addonIDs": [
+   7142644
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74871614,
+  "name": "Full Balayage",
+  "active": true,
+  "private": true,
+  "price": "500.00",
+  "duration": 240,
+  "category": "Color Services",
+  "description": "After 4 hours $150 per hour",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74871614",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74871653,
+  "name": "Partial Balayage",
+  "active": true,
+  "private": true,
+  "price": "425.00",
+  "duration": 180,
+  "category": "Color Services",
+  "description": "",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74871653",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74871705,
+  "name": "Full Highlights",
+  "active": true,
+  "private": true,
+  "price": "630.00",
+  "duration": 260,
+  "category": "Color Services",
+  "description": "",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74871705",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74871763,
+  "name": "Partial Highlights",
+  "active": true,
+  "private": true,
+  "price": "575.00",
+  "duration": 210,
+  "category": "Color Services",
+  "description": "",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74871763",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74871824,
+  "name": "Root Touch Up",
+  "active": true,
+  "private": true,
+  "price": "300.00",
+  "duration": 150,
+  "category": "Color Services",
+  "description": "",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74871824",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74871869,
+  "name": "Tone and Style",
+  "active": true,
+  "private": true,
+  "price": "300.00",
+  "duration": 150,
+  "category": "Color Services",
+  "description": "",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74871869",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74871974,
+  "name": "Color Correction",
+  "active": true,
+  "private": true,
+  "price": "550.00",
+  "duration": 240,
+  "category": "Color Services",
+  "description": "Color Correction Starts At $550 up to 4 hours. Each additional hour will be $175/hr.",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74871974",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 75796556,
+  "name": "Solid Coloring",
+  "active": true,
+  "private": true,
+  "price": "300.00",
+  "duration": 180,
+  "category": "Color Services",
+  "description": "",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=75796556",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 86422017,
+  "name": "Blonding Services",
+  "active": true,
+  "private": true,
+  "price": "500.00",
+  "duration": 180,
+  "category": "Color Services",
+  "description": "All Platinum Cards and Blonde Color Corrections Start at $500. Pricing will be finalized based on initial consulation. ",
+  "color": "#3DBE8B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=86422017",
+  "type": "service",
+  "addonIDs": [
+   7142644
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 99943078,
+  "name": "Hybrid Extension Service",
+  "active": true,
+  "private": false,
+  "price": "450.00",
+  "duration": 180,
+  "category": "Extensions Services",
+  "description": "A customized extension installation built around your particular needs — methods can be combined (for example sew-in with K-tips, tape-ins, microlinks or I-tips) for a fully personalized result. Base price $400. Please note: if K-tips are part of your installation, the service starts at $600. When booking, please describe your needs in the appointment notes so we can plan your installation.",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=99943078",
+  "type": "service",
+  "addonIDs": [],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 79843393,
+  "name": "Quick Weave",
+  "active": true,
+  "private": false,
+  "price": "250.00",
+  "duration": 210,
+  "category": "Extensions Services",
+  "description": "This service is where you bond hair extensions onto a protective cap that sits over your natural hair. Your natural hair is braided down or molded flat first, so it stays protected. Once tha cap is secure, we glue the extensions onto it to create your desired style- Whether that's long, short, curly, or sleek.",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=79843393",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 87790866,
+  "name": "Clip Ins",
+  "active": true,
+  "private": false,
+  "price": "200.00",
+  "duration": 210,
+  "category": "Extensions Services",
+  "description": "All services include a wash and blow dry before styling. Clip-ins are applied and styled to instantly add length and volume.\nBenefits\n• Quick transformation\n• No long-term commitment",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=87790866",
+  "type": "service",
+  "addonIDs": [
+   7142644
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74054477,
+  "name": "I Tips",
+  "active": true,
+  "private": false,
+  "price": "850.00",
+  "duration": 390,
+  "category": "Extensions Services",
+  "description": "Enhance your with the sleek, natural look f I-Tip Extensions. Using small, reusable keratin  tips, these extensions are individually applied to your natural hair using a microbead technique, offering a seamless, lightweight finish. I-Tips are perfect for adding volume, length, and fullness without bulk, and they're ideal for clients seeking a more long-term solution with minimal maintenance. Book your appointment today for a stunning, custom look that moves naturally with your hair!",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74054477",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74054515,
+  "name": "K Tips",
+  "active": true,
+  "private": false,
+  "price": "850.00",
+  "duration": 390,
+  "category": "Extensions Services",
+  "description": "Transform your hair with the versatile and discreet K-Tips Extensions. Using keratin-tipped strands, each extensions is securely applied to your natural hair with a gentle bonding technique that ensures a long-lasting, seamless fit. K-Tips are perfect for achieving added length, volume and fullness, while providing a lightweight and comfortable feel. With proper care, they offer a natural, undetectable look that blends flawlessly with your hair. Book your appointment today for a stunning custom style.",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74054515",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74054407,
+  "name": "Microlinks/ Beaded Weft",
+  "active": true,
+  "private": false,
+  "price": "350.00",
+  "duration": 210,
+  "category": "Extensions Services",
+  "description": "All services include a wash and blow dry before installation. Extensions are attached using micro beads for a natural and flexible style.\nBenefits\n• No glue or braids required\n• Natural movement\n• Reusable hair extensions",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74054407",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74054323,
+  "name": "Tape Ins",
+  "active": true,
+  "private": false,
+  "price": "300.00",
+  "duration": 210,
+  "category": "Extensions Services",
+  "description": "All services include a wash and blow dry before installation. Lightweight tape extensions are applied close to the scalp for a seamless blend.\nBenefits\n• Natural and lightweight feel\n• Long-lasting extension method\n• Adds volume and length",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74054323",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74054655,
+  "name": "Hybrid V Light Install + Tape Ins",
+  "active": true,
+  "private": false,
+  "price": "600.00",
+  "duration": 270,
+  "category": "Extensions Services",
+  "description": "This install is a hybrid install combined with tape ins and bulk hair to fill in breakage.",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74054655",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 84861200,
+  "name": "Brazilian Knots",
+  "active": true,
+  "private": false,
+  "price": "850.00",
+  "duration": 390,
+  "category": "Extensions Services",
+  "description": "Brazilian Knots are a luxurious strand-by-strand hair installation method that delivers maximum volume, movement, and a completely natural look—without the use of glue, heat, or braids. This technique uses an elastic thread to securely attach extensions to your natural hair, creating a seamless blend that is virtually undetectable.  This service is recommended for those seeking an ultra-natural, versatile install with minimal tension and maximum glam.",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=84861200",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   7142644
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 87792196,
+  "name": "Sew-In Maintenance ",
+  "active": true,
+  "private": false,
+  "price": "300.00",
+  "duration": 210,
+  "category": "Maintenance Service ",
+  "description": "This includes a frontal, closure, and traditional sew in maintenance. We will wash and dry your hair, remove any form of lace, clean it up and reaply it. Topping it off with a hairstyle!",
+  "color": "#FCE77B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=87792196",
+  "type": "service",
+  "addonIDs": [
+   7142644
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 87792330,
+  "name": "K-Tip/I-Tip Maintenance ",
+  "active": true,
+  "private": false,
+  "price": "300.00",
+  "duration": 210,
+  "category": "Maintenance Service ",
+  "description": "This service will include a wash and style. Extra hair may be added and tightened if needed. ",
+  "color": "#FCE77B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=87792330",
+  "type": "service",
+  "addonIDs": [
+   7142644
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 87792518,
+  "name": "Clip-In/Tape-in Maintenance ",
+  "active": true,
+  "private": false,
+  "price": "275.00",
+  "duration": 210,
+  "category": "Maintenance Service ",
+  "description": "This service will include a tightening and adjustment of hair extensions. You will also receive a wash and ",
+  "color": "#FCE77B",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=87792518",
+  "type": "service",
+  "addonIDs": [
+   7142644
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74054914,
+  "name": "Full Glam Makeup",
+  "active": true,
+  "private": false,
+  "price": "225.00",
+  "duration": 90,
+  "category": "Makeup Services",
+  "description": "Lashes and lip kit included",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74054914",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74055088,
+  "name": "Quick Glam Makeup",
+  "active": true,
+  "private": false,
+  "price": "175.00",
+  "duration": 45,
+  "category": "Makeup Services",
+  "description": "Glam in a hurry? Enjoy a quick beat! get a natural makeup look in 45 minutes.",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74055088",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 100650727,
+  "name": "Miracle Knots: Hair Included ",
+  "active": true,
+  "private": false,
+  "price": "350.00",
+  "duration": 300,
+  "category": "Natural Hair Services",
+  "description": "PLEASE READ IN ENTIRETY!\n\nMIRACLE KNOTS\nLuxury Hair Extensions + Professional Installation\nHAIR INCLUDED | ALL-INCLUSIVE PACKAGES\n\nExperience seamless volume and length with our Miracle Knots installation, complete with premium Hair Queen LA extensions.\n\nPackage Pricing\n\nLength\tTotal Price\n14 Inches\t$565\n16 Inches\t$605\n18 Inches\t$645\n20 Inches\t$680\n22 Inches\t$720\n24 Inches\t$755\n26 Inches\t$795\n28 Inches\t$835\n30 Inches\t$870\n\nPlease call ahead when scheduling to confirm your desired length is available. ",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=100650727",
+  "type": "service",
+  "addonIDs": [],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74055257,
+  "name": "Wash and Style",
+  "active": true,
+  "private": false,
+  "price": "200.00",
+  "duration": 135,
+  "category": "Natural Hair Services",
+  "description": "",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74055257",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74524145,
+  "name": "Natural Haircut",
+  "active": true,
+  "private": false,
+  "price": "200.00",
+  "duration": 30,
+  "category": "Natural Hair Services",
+  "description": "Elevate your natural beauty with our expert natural haircut service at Hair Queen LA! Whether you're embracing your curls, rocking a sleek shape-up, or going for a bold big chop, our skilled stylists specialize in precision cutting tailored to your unique texture and style goals.",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74524145",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74055163,
+  "name": "Wash and Braid Down",
+  "active": true,
+  "private": false,
+  "price": "175.00",
+  "duration": 90,
+  "category": "Natural Hair Services",
+  "description": "Get Your prepped and ready with our wash & braid down service. This essential package include a thorough shampoo and conditioning treatment to cleanse and hydrate your hair, followed by a neat, comfortable braid-down. Ideal for those preparing for wigs, weaves or protective styles, this service ensure your natural hair is clean, moisturized, and perfectly braided for a smooth installation. sit back, relax and let us take care of the prep work for you, book your wash & braid down today!",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74055163",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74054569,
+  "name": "Silk Press",
+  "active": true,
+  "private": false,
+  "price": "200.00",
+  "duration": 120,
+  "category": "Natural Hair Services",
+  "description": "Achieve sleek, shiny, and smooth hair with our silk press service. This heat based techniques straightens your natural texture without harsh chemicals, leaving your hair softs, bouncy, and frizz free. Ideal for a polished look that lasts, our expert stylist will ensure your hair remains healthy and vibrant . Book your appointment today for a flawless, silk-smooth finish!",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74054569",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74055331,
+  "name": "Braided Ponytail",
+  "active": true,
+  "private": false,
+  "price": "200.00",
+  "duration": 120,
+  "category": "Ponytail Services",
+  "description": "Wash and braiding hair included for natural hair Colors.\n* Please contact in advance for special colors.",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74055331",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74055852,
+  "name": "Genie Ponytail",
+  "active": true,
+  "private": false,
+  "price": "200.00",
+  "duration": 150,
+  "category": "Ponytail Services",
+  "description": "1-2 bundles will be needed for this style.",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74055852",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74055984,
+  "name": "Swoop Ponytails",
+  "active": true,
+  "private": false,
+  "price": "200.00",
+  "duration": 150,
+  "category": "Ponytail Services",
+  "description": "1-2 bundles will be needed for this style.",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74055984",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74056580,
+  "name": "Half-up & Half-down Sew-in",
+  "active": true,
+  "private": false,
+  "price": "350.00",
+  "duration": 180,
+  "category": "Sew In Services",
+  "description": "",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74056580",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74054262,
+  "name": "Traditional Sew In",
+  "active": true,
+  "private": false,
+  "price": "350.00",
+  "duration": 220,
+  "category": "Sew In Services",
+  "description": "Includes a wash and blow dry before installation. Extensions are sewn onto braided hair for a full, secure style.\nBenefits\n• Long-lasting protective style\n• Adds volume and length\n• Versatile styling options",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74054262",
+  "type": "service",
+  "addonIDs": [
+   6203988,
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74056479,
+  "name": "Closure sew-in Install",
+  "active": true,
+  "private": false,
+  "price": "375.00",
+  "duration": 270,
+  "category": "Sew In Services",
+  "description": "Includes a wash and blow dry before installation. A closure piece is used to create a natural scalp look without leaving natural hair out.\nBenefits\n• Protects natural hair completely\n• Natural scalp appearance\n• Long-lasting style",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74056479",
+  "type": "service",
+  "addonIDs": [
+   6479599,
+   6203988,
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74054286,
+  "name": "Frontal Sew In",
+  "active": true,
+  "private": false,
+  "price": "425.00",
+  "duration": 269,
+  "category": "Sew In Services",
+  "description": "Includes a wash and blow dry before installation. A frontal lace piece is installed for a seamless hairline and versatile styling.\nBenefits\n• Allows versatile parting styles\n• Realistic hairline appearance\n• Full protective styling",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74054286",
+  "type": "service",
+  "addonIDs": [
+   6479599,
+   6203988,
+   6203962,
+   7142644,
+   6203985,
+   6482065
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74057069,
+  "name": "Bestie Deal",
+  "active": true,
+  "private": false,
+  "price": "475.00",
+  "duration": 240,
+  "category": "Specials",
+  "description": "Bring a Bestie!  You will both recieve $200 off your wigs, free installs, and free makeup!",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74057069",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 74054855,
+  "name": "Birthday Special: Wig Install and Makeup",
+  "active": true,
+  "private": false,
+  "price": "475.00",
+  "duration": 270,
+  "category": "Specials",
+  "description": "Celebrate your special day in style with our exclusive birthday special! save $300 OFF our full-priced wigs, plus enjoy a FREE wig install and FULL GLAM Makeup application. Our expert hairstylist will ensure your wig is seamlessly installed for a flawless, natural look, while our make up artist enhance your feature with a stunning, long-lasting finish. This offer is available to be redeemed within 7 days of your birthday just bring your valid ID to verify your birthday and let us treat you to a glamorous",
+  "color": "#B7A6EB",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=74054855",
+  "type": "service",
+  "addonIDs": [
+   6203962,
+   7142644,
+   6203985
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 86803913,
+  "name": "Sew In Take Down ",
+  "active": true,
+  "private": false,
+  "price": "200.00",
+  "duration": 60,
+  "category": "Take Down Services ",
+  "description": "This service includes the removal of any wefts and braids. All the bundles are thoroughly washed, and your natural hair is washed and blow-dried to its natural texture. ",
+  "color": "#3374E3",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=86803913",
+  "type": "service",
+  "addonIDs": [
+   7142644,
+   6482076
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 86804095,
+  "name": "Wig Take down ",
+  "active": true,
+  "private": false,
+  "price": "225.00",
+  "duration": 60,
+  "category": "Take Down Services ",
+  "description": "This service includes the removal of your wig and braids. Your wig and natural hair will be washed and blown out to its natural texture. Any additional styling is an additional charge. ",
+  "color": "#3374E3",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=86804095",
+  "type": "service",
+  "addonIDs": [
+   7142644,
+   6482076
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 86804390,
+  "name": "Clip In Take Down",
+  "active": true,
+  "private": false,
+  "price": "200.00",
+  "duration": 60,
+  "category": "Take Down Services ",
+  "description": "This sevice includes the thorough removal of your current clip-in extensions, followed by a wash and blow-dry of your natural hair. Any additional styling is available for an additional charge. ",
+  "color": "#3374E3",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=86804390",
+  "type": "service",
+  "addonIDs": [
+   7142644,
+   6482076
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 86804245,
+  "name": "Tape In Take Down ",
+  "active": true,
+  "private": false,
+  "price": "200.00",
+  "duration": 120,
+  "category": "Take Down Services ",
+  "description": "This sevice includes the thorough removal of your current tape-in extensions, followed by a wash and blow-dry of your natural hair. Any additional styling is available for an additional charge. ",
+  "color": "#3374E3",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=86804245",
+  "type": "service",
+  "addonIDs": [
+   7142644,
+   6482076
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 86804318,
+  "name": "I-Tip Take Down",
+  "active": true,
+  "private": false,
+  "price": "300.00",
+  "duration": 120,
+  "category": "Take Down Services ",
+  "description": "This sevice includes the thorough removal of your current I-Tips extensions, followed by a wash and blow-dry of your natural hair. Any additional styling is available for an additional charge. ",
+  "color": "#3374E3",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=86804318",
+  "type": "service",
+  "addonIDs": [
+   7142644,
+   6482076
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ },
+ {
+  "id": 86804345,
+  "name": "K-Tip Take Down ",
+  "active": true,
+  "private": false,
+  "price": "300.00",
+  "duration": 120,
+  "category": "Take Down Services ",
+  "description": "This sevice includes the thorough removal of your current K-Tip extensions, followed by a wash and blow-dry of your natural hair. Any additional styling is available for an additional charge. ",
+  "color": "#3374E3",
+  "schedulingUrl": "https://HairQueenLA.as.me/?appointmentType=86804345",
+  "type": "service",
+  "addonIDs": [
+   7142644,
+   6482076
+  ],
+  "calendarIDs": [
+   11470854
+  ]
+ }
+]

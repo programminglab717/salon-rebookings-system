@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hq-growth"
+version = "1.0.0"
+description = "Hair Queen LA growth flows: salon rebooking (SMS + email to past salon clients)"
+requires-python = ">=3.12,<3.13"
+# Every version is pinned (build pack rule 7). requirements.lock lists the full resolved tree.
+dependencies = [
+  "langgraph==1.2.25",
+  "psycopg[binary]==3.3.9",
+  "httpx==0.29.0",
+  "pydantic==2.14.4",
+  "APScheduler==3.11.3",
+  "PyYAML==6.0.4",
+  "jsonschema==4.26.0",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest==9.2.0",
+  "pytest-cov==7.1.0",
+  "respx==0.23.1",
+  "time-machine==3.6.0",
+]
+
+[project.scripts]
+hqgrowth = "hqgrowth.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hqgrowth = ["ai/prompts/*.md", "ai/schemas/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+addopts = "-p no:cacheprovider"
+markers = ["db: needs a PostgreSQL 16 test database"]

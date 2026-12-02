@@ -1,0 +1,16 @@
+# seasons.yaml · occasions the AI may mention when one is within 21 days of the send date (07 facts.occasion).
+# Fixed dates use MM-DD; ranges use from/to; floating US holidays use a rule. Owner may edit.
+occasions:
+  - { name: "Valentine's Day",  date: "02-14" }
+  - { name: "Easter",           rule: "easter" }
+  - { name: "prom season",      from: "04-15", to: "05-31" }
+  - { name: "Mother's Day",     rule: "nth_weekday", month: 5, weekday: SUN, n: 2 }
+  - { name: "graduation season", from: "05-15", to: "06-20" }
+  - { name: "the 4th of July",  date: "07-04" }
+  - { name: "back to school",   from: "08-01", to: "08-31" }
+  - { name: "Halloween",        date: "10-31" }
+  - { name: "Thanksgiving",     rule: "nth_weekday", month: 11, weekday: THU, n: 4 }
+  - { name: "Christmas",        date: "12-25" }
+  - { name: "New Year's Eve",   date: "12-31" }
+# Pick the nearest upcoming occasion within 21 days (a range counts while today is inside it or it starts within 21 days).
+# Never an occasion that is already over.
